@@ -1,0 +1,8 @@
+title: Reservatórios e Lista
+layout:
+  - GerarLegendaEquipamentos
+  - LegendaReservatorios
+  - CortesReservatorio
+  - VasoExpansao
+  - Quantitativo
+  - LimparProjeto

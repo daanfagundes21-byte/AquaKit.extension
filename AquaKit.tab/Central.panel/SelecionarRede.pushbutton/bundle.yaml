@@ -1,0 +1,5 @@
+title: Selecionar Rede
+tooltip: >-
+  Seleciona toda a rede ligada aos elementos escolhidos, parando nos reservatórios e bombas.
+  Shift+clique atravessa os equipamentos (central inteira).
+author: AquaKit

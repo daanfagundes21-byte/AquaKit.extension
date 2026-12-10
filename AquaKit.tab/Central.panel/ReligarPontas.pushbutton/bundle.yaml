@@ -1,0 +1,6 @@
+title: Religar Pontas
+tooltip: >-
+  Conecta pontas livres coincidentes (menos de 2 mm e alinhadas), inclusive nos bocais.
+  Não move nada. Uniões bronze entre coletores ficam de fora (ligadas em um lado só).
+  Sem seleção, age na vista ativa.
+author: AquaKit

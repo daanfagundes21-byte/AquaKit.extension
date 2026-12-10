@@ -1,0 +1,4 @@
+title: Renumerar Vistas
+tooltip: >-
+  Renumera as vistas (viewports) da prancha ativa de uma vez, sem conflito de numeros duplicados. Informe a nova ordem, ex: 1,3,2,4,5.
+author: AquaKit

@@ -1,0 +1,4 @@
+title: Desconectar Tanque
+tooltip: >-
+  Solta todas as ligações dos tanques/equipamentos selecionados (as peças ficam no lugar). Use antes de editar ou trocar um tanque; depois religue com Religar Pontas. Se nada estiver selecionado, pede para clicar nos tanques.
+author: AquaKit

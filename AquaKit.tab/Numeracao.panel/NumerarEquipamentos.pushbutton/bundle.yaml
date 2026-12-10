@@ -1,0 +1,4 @@
+title: Numerar Equipamentos
+tooltip: >-
+  Numera a coluna ITEM da LISTA DE EQUIPAMENTOS na ordem fixa (reservatórios, coletores, aquecedores, bombas, vasos). Gravidade 101, 102...; pressurizado 201, 202...; obra de um sistema só 01, 02... Rodar de novo quando entrar ou sair equipamento.
+author: AquaKit

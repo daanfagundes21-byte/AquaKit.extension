@@ -1,0 +1,4 @@
+title: Luvas 3 m
+tooltip: >-
+  Divide os tubos maiores que a barra (padrão 3,00 m) e coloca uma luva a cada barra, a partir da ponta inicial. Usa a luva das preferências de roteamento do tipo de tubo; se não houver, pede a família uma vez. Sem seleção, age na vista ativa (pede confirmação com a contagem).
+author: AquaKit

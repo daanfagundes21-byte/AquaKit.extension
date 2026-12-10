@@ -1,0 +1,6 @@
+title: Checar Central
+tooltip: >-
+  Relatório (só leitura) da seleção ou da vista ativa: pontas livres, bocais sem ligação,
+  Ø incompatível, tubos fora de eixo (0/45/90), lombadas e sifões (joelhos acima do mínimo)
+  interferência tubo x tubo e peças "PRODUTO INEXISTENTE" (Ø fora do catálogo). Clique nos IDs do relatório para selecionar.
+author: AquaKit

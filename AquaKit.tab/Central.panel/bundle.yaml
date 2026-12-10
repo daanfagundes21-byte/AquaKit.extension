@@ -1,0 +1,6 @@
+title: Central
+layout:
+  - ChecarCentral
+  - ReligarPontas
+  - SelecionarRede
+  - DesconectarTanque

@@ -1,0 +1,4 @@
+title: Legenda Equip.
+tooltip: >-
+  Desenha a legenda LEG- LISTA DE EQUIPAMENTOS no padrão Tecset (um quadro por sistema, faixas cinza, descrição em 2 linhas, QTD 02) a partir dos equipamentos do modelo. Rodar depois do Numerar Equipamentos e de novo sempre que entrar ou sair equipamento.
+author: AquaKit

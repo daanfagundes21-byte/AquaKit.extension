@@ -1,0 +1,6 @@
+title: Pranchas
+layout:
+  - ChecarPrancha
+  - EscalaQueCabe
+  - RenumerarVistas
+  - EspelharPranchas
